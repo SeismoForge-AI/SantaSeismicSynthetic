@@ -4,7 +4,7 @@ Very synthetic 2D seismic velocity models for testing inversion workflows
 (such as full-waveform inversion, FWI), in the spirit of the Marmousi model:
 a shallow water layer with a flat waterbottom over a simple 1D velocity
 gradient, with — in the "Santa" model — a blocky picture of Santa embedded
-as velocity anomalies of Marmousi-scale magnitude. The objective is to
+as velocity anomalies of at most ±500 m/s. The objective is to
 recover Santa from bandlimited seismic data.
 
 Two models are provided, both stored in [MDIO](https://mdio.dev) format
